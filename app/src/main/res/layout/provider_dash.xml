@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/providMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Provider Dashboard"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.023" />
+
+    <Button
+        android:id="@+id/resetBtn"
+        android:layout_width="205dp"
+        android:layout_height="57dp"
+        android:layout_marginTop="613dp"
+        android:layout_marginEnd="102dp"
+        android:layout_marginBottom="61dp"
+        android:text="Change Password"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <Button
+        android:id="@+id/settingsBtn"
+        android:layout_width="205dp"
+        android:layout_height="57dp"
+        android:layout_marginTop="539dp"
+        android:layout_marginBottom="135dp"
+        android:text="User Settings"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.697" />
+
+    <Button
+        android:id="@+id/postProductBtn"
+        android:layout_width="205dp"
+        android:layout_height="57dp"
+        android:layout_marginTop="410dp"
+        android:text="Post Product"
+        app:layout_constraintBottom_toTopOf="@+id/settingsBtn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/offers_button"
+        android:layout_width="205dp"
+        android:layout_height="57dp"
+        android:text="Offers"
+        app:layout_constraintBottom_toTopOf="@+id/chatBtn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/userDashLoc"
+        app:layout_constraintVertical_bias="0.831" />
+
+    <TextView
+        android:id="@+id/userDashLoc"
+        android:layout_width="386dp"
+        android:layout_height="38dp"
+        android:layout_marginTop="68dp"
+        android:hint="city, country"
+        android:text="City, Country"
+        android:textAlignment="textStart"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/myProducts"
+        android:layout_width="206dp"
+        android:layout_height="53dp"
+        android:layout_marginTop="339dp"
+        android:text="My Products"
+        app:layout_constraintBottom_toTopOf="@+id/postProductBtn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/notificationCount"
+        android:layout_width="35dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="256dp"
+        android:layout_marginEnd="120dp"
+        android:layout_marginBottom="168dp"
+        android:text="7"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toTopOf="@+id/postProductBtn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/chatBtn"
+        android:layout_width="205dp"
+        android:layout_height="57dp"
+        android:layout_marginBottom="24dp"
+        android:text="Chats"
+        app:layout_constraintBottom_toTopOf="@+id/myProducts"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

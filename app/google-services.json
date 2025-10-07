@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "400288743623",
+    "firebase_url": "https://group7bartertrade-default-rtdb.firebaseio.com",
+    "project_id": "group7bartertrade",
+    "storage_bucket": "group7bartertrade.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:400288743623:android:8c55aff0dff1648101bee2",
+        "android_client_info": {
+          "package_name": "com.example.group7_bartertrade"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzgO643_6sMPupuUc-pfTjPbdfkg-dHew"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

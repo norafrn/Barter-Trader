@@ -1,0 +1,37 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/editProductName"
+        android:layout_width="match_parent"
+        android:layout_height="61dp"
+        android:hint="Product Name" />
+
+    <Spinner
+        android:id="@+id/editProductCategory"
+        android:layout_width="match_parent"
+        android:layout_height="61dp"
+        android:spinnerMode="dropdown" />
+
+    <Spinner
+        android:id="@+id/editProductCondition"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:spinnerMode="dropdown" />
+
+    <EditText
+        android:id="@+id/editProductDescription"
+        android:layout_width="match_parent"
+        android:layout_height="73dp"
+        android:hint="Description" />
+
+    <Button
+        android:id="@+id/saveProductButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save" />
+</LinearLayout>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" >
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Group7_BarterTrade" >
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyD1gk06oy2omNEgfOrf3rFT6Cca2zBkKIc" />
+        <activity
+            android:name=".ui.HomeActivity"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ui.ReceiverInboxActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.ProviderInboxActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.RegistrationActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.DashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.ResetPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.NewPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.SearchProductActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.ListProductActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.ProductDetails"
+            android:exported="false" />
+        <activity
+            android:name=".ui.offerAnExchangeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.ChatsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.ProductNotificationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.DirectMessageActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.MapViewActivity"
+            android:exported="false" />
+        <service
+            android:name=".firebase.MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+        <activity
+            android:name=".ui.MyProductsActivity"
+            android:exported="false"/>
+        <activity
+            android:name=".ui.MyProductDetailsActivity"
+            android:exported="false"/>
+        <activity
+            android:name=".ui.EditProductActivity"
+            android:exported="false"/>
+    </application>
+
+
+</manifest>

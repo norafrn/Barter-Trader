@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">Group7_BarterTrade</string>
+    <string name="VALID_USER">Registration successful! Redirecting you to the login page…</string>
+    <string name="INVALID_NAME">Registration unsuccessful. Name can only contain letters.</string>
+    <string name="INVALID_EMAIL">Registration unsuccessful. Invalid email address.</string>
+    <string name="INVALID_PASSWORD">Registration unsuccessful. Password can only contain letters, number or _.!?</string>
+    <string name="INVALID_LENGTH_PASSWORD">Registration unsuccessful. Password must be 8–12 characters long.</string>
+    <string name="INVALID_ROLE">Registration unsuccessful. Please select a role.</string>
+    <string name="INVALID_FORMAT">Email or password are not proper format please re-enter credentials</string>
+    <string name="INCORRECT_CREDENTIALS">Entered email or password is incorrect, please try again</string>
+    <string name="UNREGISTERED_EMAIL">Entered email is not registered.</string>
+    <string name="REGISTERED_EMAIL">Entered email is registered.</string>
+    <string name="REGISTERED_TWICE">Entered email is registered. Click Reset Password to change password</string>
+    <string name="VERIFY_FIRST">Please verify your email before proceeding</string>
+    <string name="PASSWORD_MISMATCH">Your passwords do not match. Please try again.</string>
+    <string name="PASSWORD_RESET_SUCCESS">Password reset successfully! Please log in with your new password.</string>
+    <string name="PASSWORD_RESET_FAILURE">Password reset failed. Please try again.</string>
+    <string name="ROLE_UPDATE_FAILURE">Role update failed. Please try again.</string>
+    <string name="ROLE_UPDATE_SUCCESS">Role updated successfully!</string>
+    <string name="DATABASE_URL">https://group7bartertrade-default-rtdb.firebaseio.com/</string>
+    <string name="user_settings">User Settings</string>
+    <string name="PRODUCT_LISTING_SUCCESSFUL">Product posted successfully</string>
+    <string name="NO_SEARCH_RESULTS">No search results found, please try again</string>
+    <string name="LOAD_PRODUCTS_ERROR">Error occurred while loading products</string>
+    <string name="MISSING_USER_LOCATION">Unable to load user location</string>
+    <string name="MISSING_LOCATION_DATA">Unable to load some products because product location is missing or invalid</string>
+    <integer name="MIN_RANGE_METERS">15000</integer>
+    <string name="INVALID_PRODUCT_NAME">Please enter a name</string>
+    <string name="SHORT_PRODUCT_NANE">Name must be between 2 and 100 characters</string>
+    <string name="INVALID_PRODUCT_CONDITION">Please enter a condition</string>
+    <string name="INVALID_PRODUCT_CATEGORY">Please select a category</string>
+    <string name="INVALID_PRODUCT_DESCRIPTION">Please enter a description</string>
+    <string name="SHORT_PRODUCT_DESCRIPTION">Description must be between 50 and 500 characters</string>
+    <string name="LOGIN_REQUIRED">Please log in to continue</string>
+    <string name="no_products_message">Nothing to see here yet</string>
+    <string name="error_loading_products">Failed to load products. Please try again.</string>
+    <string name="back">Back</string>
+    <string name="confirm">Confirm</string>
+    <string name="PRODUCT_NOTIFICATION_TITLE">New Product!</string>
+    <string name="type_your_message">Write a Message</string>
+
+
+
+    <string name="PRODUCT_NAME_UNAVAILABLE">Name failed to load, or unavailable</string>
+    <string name="PRODUCT_CATEGORY_UNAVAILABLE">Category failed to load, or unavailable</string>
+    <string name="PRODUCT_CONDITION_UNAVAILABLE">Condition failed to load, or unavailable</string>
+    <string name="PRODUCT_DESCRIPTION_UNAVAILABLE">Description failed to load, or unavailable</string>
+
+    <string-array name="user_roles">
+        <item>Select your role</item>
+        <item>Provider</item>
+        <item>Receiver</item>
+    </string-array>
+
+    <string-array name="product_condition">
+        <item>Select Condition</item>
+        <item>Very Good</item>
+        <item>Good</item>
+        <item>Fair</item>
+    </string-array>
+
+    <string-array name="product_category">
+        <item>Select Category</item>
+        <item>Clothing</item>
+        <item>Home Appliances</item>
+        <item>Books</item>
+        <item>Toys</item>
+    </string-array>
+
+
+</resources>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/ReciveMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="64dp"
+        android:layout_marginTop="16dp"
+        android:text="Receiver Dashboard"
+        android:textSize="34sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/resetBtn"
+        android:layout_width="205dp"
+        android:layout_height="57dp"
+        android:layout_marginStart="103dp"
+        android:layout_marginBottom="45dp"
+        android:text="Reset Password"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/settingsBtn"
+        android:layout_width="205dp"
+        android:layout_height="57dp"
+        android:layout_marginStart="103dp"
+        android:layout_marginBottom="26dp"
+        android:text="User Settings"
+        app:layout_constraintBottom_toTopOf="@+id/resetBtn"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/findProducts"
+        android:layout_width="205dp"
+        android:layout_height="57dp"
+        android:layout_marginStart="103dp"
+        android:layout_marginBottom="24dp"
+        android:text="Find Products "
+        app:layout_constraintBottom_toTopOf="@+id/settingsBtn"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+    <Button
+        android:id="@+id/offers_button"
+        android:layout_width="205dp"
+        android:layout_height="57dp"
+        android:layout_marginStart="103dp"
+        android:layout_marginBottom="28dp"
+        android:text="Inbox"
+        app:layout_constraintBottom_toTopOf="@+id/findProducts"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/userDashLoc"
+        android:layout_width="380dp"
+        android:layout_height="46dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="24dp"
+        android:hint="City,Country"
+        android:text="City,Country"
+        android:textAlignment="viewStart"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView3" />
+
+
+    <TextView
+        android:id="@+id/notificationCount"
+        android:layout_width="35dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="260dp"
+        android:layout_marginBottom="4dp"
+        android:text="7"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toTopOf="@+id/chatBtn"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/chatBtn"
+        android:layout_width="205dp"
+        android:layout_height="57dp"
+        android:layout_marginStart="100dp"
+        android:layout_marginBottom="28dp"
+        android:text="Chats"
+        app:layout_constraintBottom_toTopOf="@+id/offers_button"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
